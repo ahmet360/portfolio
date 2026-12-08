@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ahmet Elci — Portfolio (Layout B)</title>
+    <meta name="description" content="Ahmet Elci portfolio, Layout B: profile sidebar and project grid." />
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="css/site.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="top wrap">
+      <a class="name" href="b.html">Ahmet Elci</a>
+      <nav class="nav" aria-label="Main">
+        <a href="b.html" aria-current="page">Work</a>
+        <a href="resume.html">Résumé</a>
+      </nav>
+    </header>
+
+    <main id="main" class="wrap layout-b">
+      <aside class="profile card" aria-labelledby="about">
+        <p class="eyebrow">Layout B · sidebar</p>
+        <h1 id="about" style="font-size: 1.6rem">Ahmet Elci</h1>
+        <p><strong>Looking for:</strong> summer internship in AI agents and intelligent automation.</p>
+        <p class="muted">NJIT student · <span class="fill">[FILL major, class year]</span></p>
+        <ul class="plain">
+          <li><a href="resume.html">Résumé draft</a></li>
+          <li><a href="https://github.com/ahmet360">GitHub: ahmet360</a></li>
+          <li><span class="fill">[FILL LinkedIn URL]</span></li>
+        </ul>
+      </aside>
+
+      <div>
+        <h2>Work</h2>
+        <div class="cards" style="grid-template-columns: 1fr">
+          <div class="card">
+            <span class="tag done">Finished · demo</span>
+            <h3 style="margin-top: 10px">Common Thread T-shirt store</h3>
+            <dl class="facts">
+              <dt>Built</dt><dd>Two store versions with checks on size, quantity and total, plus saved fake orders</dd>
+              <dt>My part</dt><dd>Solo: research, plan, build, tests</dd>
+              <dt>Checked</dt><dd>8 unit tests, browser order + reload test, phone layout</dd>
+            </dl>
+            <div class="links">
+              <a href="projects/common-thread.html">Read case study</a>
+              <a href="https://github.com/ahmet360/common-thread-store">Code</a>
+            </div>
+          </div>
+          <div class="card">
+            <span class="tag planned">Planned · looking for a team</span>
+            <h3 style="margin-top: 10px">Group business project</h3>
+            <dl class="facts">
+              <dt>Built</dt><dd>Nothing yet</dd>
+              <dt>My part</dt><dd>To be agreed with the team</dd>
+              <dt>Status</dt><dd>Looking for a team in the IS117 partner discussion</dd>
+            </dl>
+            <div class="links">
+              <a href="projects/group-business.html">Status and plan</a>
+            </div>
+          </div>
+          <div class="card">
+            <span class="tag done">Finished</span>
+            <h3 style="margin-top: 10px">This portfolio</h3>
+            <dl class="facts">
+              <dt>Built</dt><dd>Two layouts, three case studies, résumé page</dd>
+              <dt>My part</dt><dd>Solo</dd>
+              <dt>Checked</dt><dd>Links, phone layout, reader can find each project</dd>
+            </dl>
+            <div class="links">
+              <a href="projects/portfolio.html">Read case study</a>
+              <a href="https://github.com/ahmet360/portfolio">Code</a>
+            </div>
+          </div>
+        </div>
+        <p class="muted" style="margin-top: 16px">Earlier: <a href="https://github.com/ahmet360/is117-web-server">Node.js/Express web server</a>.</p>
+      </div>
+    </main>
+
+    <footer class="wrap">
+      <p>Built for IS117 at NJIT. <a href="./">See Layout A</a> (the other version of this page).</p>
+    </footer>
+  </body>
+</html>

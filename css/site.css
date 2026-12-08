@@ -1,0 +1,79 @@
+/* Ahmet Elci portfolio — shared by Layout A, Layout B and all article pages */
+:root {
+  --ink: #16191d;
+  --muted: #59616b;
+  --paper: #f7f8fa;
+  --card: #ffffff;
+  --line: #dde1e6;
+  --accent: #3b47c9;
+  --done: #1f7a4d;
+  --planned: #9a5b00;
+  --radius: 12px;
+  --font: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --mono: ui-monospace, Consolas, monospace;
+}
+* { box-sizing: border-box; }
+body { margin: 0; font-family: var(--font); color: var(--ink); background: var(--paper); line-height: 1.55; }
+a { color: var(--accent); }
+a:focus-visible, button:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+img { max-width: 100%; height: auto; }
+.wrap { width: min(980px, 100% - 32px); margin-inline: auto; }
+.skip-link { position: absolute; left: -999px; }
+.skip-link:focus { left: 16px; top: 8px; background: var(--card); padding: 8px; z-index: 10; }
+
+.top { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; padding-block: 18px; }
+.name { font-weight: 800; font-size: 1.15rem; color: var(--ink); text-decoration: none; }
+.nav { display: flex; gap: 16px; flex-wrap: wrap; }
+.nav a { color: var(--ink); font-weight: 600; text-decoration: none; }
+.nav a:hover, .nav a[aria-current="page"] { color: var(--accent); text-decoration: underline; }
+
+h1 { font-size: clamp(1.9rem, 4.5vw, 2.8rem); line-height: 1.15; margin: 0 0 12px; }
+h2 { font-size: 1.5rem; margin: 0 0 12px; }
+h3 { font-size: 1.15rem; margin: 0 0 6px; }
+.eyebrow { text-transform: uppercase; letter-spacing: 0.08em; font-size: 0.78rem; font-weight: 700; color: var(--muted); margin: 0 0 8px; }
+.muted { color: var(--muted); }
+.lead { font-size: 1.15rem; max-width: 62ch; }
+section { padding-block: 28px; }
+.section-line { border-top: 1px solid var(--line); }
+
+.tag { display: inline-block; font-size: 0.75rem; font-weight: 700; padding: 2px 10px; border-radius: 999px; border: 1.5px solid currentColor; }
+.tag.done { color: var(--done); }
+.tag.planned { color: var(--planned); }
+
+.card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+.card .links { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 10px; font-weight: 600; }
+
+.button { display: inline-block; background: var(--accent); color: #fff; text-decoration: none; font-weight: 700; padding: 12px 20px; border-radius: 999px; }
+.button.ghost { background: transparent; color: var(--accent); border: 2px solid var(--accent); }
+.actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 16px; }
+
+.fill { background: #fff4d6; border: 1px dashed #c99a1d; padding: 0 4px; border-radius: 4px; }
+ul.plain { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+dl.facts { display: grid; grid-template-columns: max-content 1fr; gap: 6px 16px; margin: 0; }
+dl.facts dt { font-weight: 700; }
+dl.facts dd { margin: 0; }
+code { font-family: var(--mono); font-size: 0.92em; }
+table { border-collapse: collapse; width: 100%; background: var(--card); }
+th, td { text-align: left; padding: 8px 10px; border: 1px solid var(--line); vertical-align: top; }
+.table-scroll { overflow-x: auto; }
+
+/* Layout B: profile sidebar + project grid */
+.layout-b { display: grid; grid-template-columns: 280px 1fr; gap: 28px; padding-block: 24px 40px; align-items: start; }
+.profile { position: sticky; top: 16px; }
+
+/* Articles */
+article { max-width: 72ch; }
+article h2 { margin-top: 28px; }
+.crumbs { font-size: 0.9rem; margin: 8px 0 0; }
+
+footer { border-top: 1px solid var(--line); padding-block: 20px 36px; color: var(--muted); font-size: 0.9rem; }
+
+@media (max-width: 760px) {
+  .layout-b { grid-template-columns: 1fr; }
+  .profile { position: static; }
+}
+@media print {
+  .top nav, footer, .actions { display: none; }
+  body { background: #fff; }
+}

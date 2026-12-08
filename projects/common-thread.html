@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Common Thread T-shirt store — case study · Ahmet Elci</title>
+    <meta name="description" content="How I built and tested two versions of a demo T-shirt store for IS117." />
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="../css/site.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="top wrap">
+      <a class="name" href="../">Ahmet Elci</a>
+      <nav class="nav" aria-label="Main">
+        <a href="../#projects">Projects</a>
+        <a href="../resume.html">Résumé</a>
+      </nav>
+    </header>
+
+    <main id="main" class="wrap">
+      <article>
+        <p class="crumbs"><a href="../">Portfolio</a> / Common Thread</p>
+        <p class="eyebrow" style="margin-top: 16px"><span class="tag done">Finished · demo</span> · Solo project · IS117 Fall 2026</p>
+        <h1>Common Thread: one white tee, two ways to sell it</h1>
+
+        <div class="actions">
+          <a class="button" href="https://ahmet360.github.io/common-thread-store/a/">Try Version A</a>
+          <a class="button ghost" href="https://ahmet360.github.io/common-thread-store/b/">Try Version B</a>
+          <a class="button ghost" href="https://github.com/ahmet360/common-thread-store">See the code</a>
+        </div>
+
+        <h2>The problem</h2>
+        <p>Students want an easy everyday shirt that doesn't cost much. Student creators want somewhere to share a design with people they know. One page has to work for both, and the shopper has to be able to buy without getting lost.</p>
+        <p class="muted">Both groups are hypotheses from my research, not proven demand.</p>
+
+        <h2>What I looked at first</h2>
+        <p>In November I compared three real stores: UNIQLO, Threadless and TeePublic. UNIQLO puts the size, price and cart button right next to the product photo. Threadless and TeePublic lead with artists and designs, and a signup popup interrupted my route on Threadless.</p>
+        <p><strong>Design choice I made from this:</strong> keep the size, quantity and total right next to the shirt in both versions, and never block the buying task with a popup.</p>
+
+        <h2>What I built</h2>
+        <ul>
+          <li><strong>Version A, shop first:</strong> the shirt, the $18 sample price, size, quantity and live total come first. The creator idea is one link away.</li>
+          <li><strong>Version B, community first:</strong> the creator-community idea and a sample design story come first, followed by the same shirt and the same order form.</li>
+          <li><strong>Checks while ordering:</strong> you have to pick a size, and the quantity must be a whole number from 1 to 10. The total updates as you type. A wrong entry shows a message and saves nothing.</li>
+          <li><strong>Demo order:</strong> fake name and email only. You get a reference like <code>CT-261208-ERBN</code>.</li>
+          <li><strong>Order history:</strong> orders are saved in the browser (<code>localStorage</code>), so they're still there after a reload. Orders from A and B appear in the same list, and you can look one up by reference.</li>
+        </ul>
+
+        <h2>How I checked it</h2>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>Check</th><th>Result (Dec 8, 2026)</th></tr></thead>
+            <tbody>
+              <tr><td>No size picked</td><td>"Choose a size" message, no order saved</td></tr>
+              <tr><td>Quantity <code>abc</code></td><td>"Enter a whole number from 1 to 10", no order saved</td></tr>
+              <tr><td>Total</td><td>2 × $18.00 = $36.00 (A); 3 × $18.00 = $54.00 (B)</td></tr>
+              <tr><td>Order, then reload</td><td>CT-261208-ERBN (2 × M, $36.00) found in history and by lookup</td></tr>
+              <tr><td>A and B share history</td><td>Both orders listed, newest first</td></tr>
+              <tr><td>Phone width (375 px)</td><td>No sideways scrolling</td></tr>
+              <tr><td>Automated tests</td><td>8 of 8 pass (<code>node --test tests/store.test.mjs</code>)</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2>Classmate test</h2>
+        <p><span class="fill">[FILL: who tried it, without coaching. Where did they hesitate in A and in B? Did they find their order after reloading?]</span></p>
+
+        <h2>Which version I'd launch</h2>
+        <p><span class="fill">[FILL after the classmate test. My plan predicted A because budget shoppers want the shirt and price first.]</span></p>
+
+        <h2>Peer feedback and what changed</h2>
+        <ul>
+          <li>Issue: <span class="fill">[FILL: link to the real GitHub issue]</span></li>
+          <li>What I changed: <span class="fill">[FILL]</span></li>
+          <li>Retry: <span class="fill">[FILL: what happened when the same person tried again]</span></li>
+        </ul>
+
+        <h2>How AI helped</h2>
+        <p>I used Claude, an AI coding assistant, to write the first version of the HTML, CSS, JavaScript and tests from my research and plan. <span class="fill">[FILL in your own words: what you checked, what you understand, and anything you changed or rejected.]</span></p>
+
+        <h2>Limits and what I'd try next</h2>
+        <ul>
+          <li>Orders are only saved in the browser that placed them. Another device won't see them.</li>
+          <li>There are no real payments, accounts or creator uploads.</li>
+          <li>Next: let a creator submit a design for review, and test that with a real student creator.</li>
+        </ul>
+      </article>
+    </main>
+
+    <footer class="wrap"><p><a href="../">Back to portfolio</a></p></footer>
+  </body>
+</html>
