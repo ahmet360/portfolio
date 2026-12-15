@@ -30,15 +30,44 @@
           <a class="button ghost" href="https://github.com/ahmet360/common-thread-store">See the code</a>
         </div>
 
-        <h2>The problem</h2>
+        <h2 id="problem">The problem</h2>
         <p>Students want an easy everyday shirt that doesn't cost much. Student creators want somewhere to share a design with people they know. One page has to work for both, and the shopper has to be able to buy without getting lost.</p>
         <p class="muted">Both groups are hypotheses from my research, not proven demand.</p>
 
-        <h2>What I looked at first</h2>
+        <h2 id="research">What I looked at first</h2>
         <p>In November I compared three real stores: UNIQLO, Threadless and TeePublic. UNIQLO puts the size, price and cart button right next to the product photo. Threadless and TeePublic lead with artists and designs, and a signup popup interrupted my route on Threadless.</p>
         <p><strong>Design choice I made from this:</strong> keep the size, quantity and total right next to the shirt in both versions, and never block the buying task with a popup.</p>
+        <p>Sources (checked November 2026): <a href="https://www.uniqlo.com/us/en/">UNIQLO</a> · <a href="https://www.threadless.com/">Threadless</a> · <a href="https://www.teepublic.com/">TeePublic</a></p>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th></th><th>Position 1: the everyday shirt</th><th>Position 2: your community's designs</th></tr></thead>
+            <tbody>
+              <tr><td>Shopper</td><td>A student on a budget who wants an easy shirt that goes with everything</td><td>A student creator who wants to share a design with people they know</td></tr>
+              <tr><td>Like</td><td>UNIQLO: product, price and size first</td><td>Threadless / TeePublic: artists and designs first</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p><strong>Audience I chose:</strong> the budget student first, with creators as a second audience. <strong>Brand personality:</strong> the Everyman archetype, "a good shirt for everybody". It's plain-spoken, fair-priced and about belonging, not luxury. <strong>Honest persuasion:</strong> show the full price and total before ordering (no hidden fees), and use real community stories once creators exist, never fake reviews or fake scarcity.</p>
+        <p class="muted">Assumptions still to test: that budget students care more about price and fit than about the design, and that student creators would actually share their designs.</p>
 
-        <h2>What I built</h2>
+        <h2 id="plan">Plan</h2>
+        <p><strong>Shopper:</strong> a student on a budget. <strong>Promise:</strong> a good shirt for everybody, at a price that makes sense. <strong>Two designs:</strong> Version A puts the shirt, price and order form first. Version B tells the community story first, then shows the same shirt and form.</p>
+        <p><strong>Tools:</strong> plain HTML, CSS and JavaScript modules on GitHub Pages. The store is one product and one form, so it doesn't need a framework or a build step, and GitHub Pages hosts it for free. Orders use demo data saved with <code>localStorage</code>. JavaScript saves each order with a reference like <code>CT-261208-ABCD</code> and its total, and the Order history page reads them back after a reload.</p>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>User story</th><th>How I'll tell it works</th></tr></thead>
+            <tbody>
+              <tr><td>As a budget shopper, I want to see the price and my total before I order, so I'm not surprised.</td><td>Change the quantity and the total updates. 2 × $18 shows $36.</td></tr>
+              <tr><td>As a shopper, I want a clear message if I forget my size, so I can fix it.</td><td>Submit with no size: a message appears and no order is saved.</td></tr>
+              <tr><td>As a shopper, I want to find my order again later, so I know it went through.</td><td>Place a demo order, reload, and find the same reference and total in Order history.</td></tr>
+              <tr><td>As a student creator, I want to know how to prepare a design, so I can take part later.</td><td>The "For creators" section lists the steps, and it says uploads are not built yet.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p><strong>React idea in my own site:</strong> a <em>component</em> is a reusable piece of a page. My order form is used by both Version A and Version B through the same <code>shop.js</code>. <em>State</em> is information that can change: the size and quantity the shopper picks, which change the total shown on screen.</p>
+        <p><strong>Other checks planned:</strong> order with only the keyboard (Tab, arrow keys, Enter), check a 375&nbsp;px phone screen, and protect private data by using fake names and emails only, with nothing sent off the device. <strong>Worth measuring:</strong> how many visitors who pick a size go on to place an order, in A versus B. A privacy-friendly analytics tool such as GoatCounter could count it.</p>
+
+        <h2 id="build">What I built</h2>
         <ul>
           <li><strong>Version A, shop first:</strong> the shirt, the $18 sample price, size, quantity and live total come first. The creator idea is one link away.</li>
           <li><strong>Version B, community first:</strong> the creator-community idea and a sample design story come first, followed by the same shirt and the same order form.</li>
@@ -47,7 +76,7 @@
           <li><strong>Order history:</strong> orders are saved in the browser (<code>localStorage</code>), so they're still there after a reload. Orders from A and B appear in the same list, and you can look one up by reference.</li>
         </ul>
 
-        <h2>How I checked it</h2>
+        <h2 id="checks">How I checked it</h2>
         <div class="table-scroll">
           <table>
             <thead><tr><th>Check</th><th>Result (Dec 8, 2026)</th></tr></thead>
@@ -63,23 +92,23 @@
           </table>
         </div>
 
-        <h2>Classmate test</h2>
+        <h2 id="classmate-test">Classmate test</h2>
         <p><span class="fill">[FILL: who tried it, without coaching. Where did they hesitate in A and in B? Did they find their order after reloading?]</span></p>
 
-        <h2>Which version I'd launch</h2>
+        <h2 id="launch">Which version I'd launch</h2>
         <p><span class="fill">[FILL after the classmate test. My plan predicted A because budget shoppers want the shirt and price first.]</span></p>
 
-        <h2>Peer feedback and what changed</h2>
+        <h2 id="improve">Peer feedback and what changed</h2>
         <ul>
           <li>Issue: <a href="https://github.com/ahmet360/common-thread-store/issues/1">#1, the store had little branding and looked like the class starter</a></li>
           <li>What I changed: I picked the Everyman archetype ("a good shirt for everybody") and gave the store one identity in A, B and Order history. It now has a spool logo, denim and red-thread colors, a stitched seam motif, a promise line and a values band. The shirt, price, form and order logic stayed the same, and all 8 tests still pass.</li>
           <li>Retry: <span class="fill">[FILL: what happened when the same person tried again]</span></li>
         </ul>
 
-        <h2>How AI helped</h2>
+        <h2 id="ai">How AI helped</h2>
         <p>I used Claude, an AI coding assistant, to write the first version of the HTML, CSS, JavaScript and tests from my research and plan. <span class="fill">[FILL in your own words: what you checked, what you understand, and anything you changed or rejected.]</span></p>
 
-        <h2>Limits and what I'd try next</h2>
+        <h2 id="next">Limits and what I'd try next</h2>
         <ul>
           <li>Orders are only saved in the browser that placed them. Another device won't see them.</li>
           <li>There are no real payments, accounts or creator uploads.</li>

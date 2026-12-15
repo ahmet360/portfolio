@@ -30,35 +30,52 @@
           <a class="button ghost" href="https://github.com/ahmet360/portfolio">See the code</a>
         </div>
 
-        <h2>The role I want</h2>
+        <h2 id="role">The role I want</h2>
         <p>A summer internship in <strong>enterprise AI and automation</strong>. That matches my work as Head of IT at Fast DTF Transfer, where I built Shopify and Google Apps Script automations (<a href="../resume.html">résumé</a>).</p>
 
-        <h2>A real posting that shaped the site</h2>
+        <h2 id="research">A real posting that shaped the site</h2>
         <p>Verizon's Next Gen Rep Experience summer 2027 internship, shared in our IS117 announcements on Dec 5, asks for project or work experience in intelligent automation and workflow engineering. Our instructor's advice was to show what you automated, how you tested it with users and what you improved.</p>
         <p><strong>What I changed because of it:</strong> every project card and case study answers three questions in the same order: <em>what I built</em>, <em>how I checked it</em> and <em>what changed</em>. My part is labeled on every project.</p>
 
-        <h2>Two layouts</h2>
+        <h2 id="plan">Plan</h2>
+        <p><strong>Target role:</strong> summer internship in enterprise AI and automation. <strong>Reader:</strong> a hiring manager or recruiter for that kind of role, often skimming on a phone. <strong>Goal:</strong> within a minute they can see what I built, my part, how I checked it, and open the code.</p>
+        <p><strong>Two layouts to compare:</strong> A is one page that scrolls; B has a sidebar that keeps my role, résumé and profiles in view. <strong>Tools:</strong> plain HTML and CSS on GitHub Pages. A few static pages don't need a framework, and the site stays fast and free to host. <strong>Look:</strong> clean and direct, with each project answering the same three questions in the same order, so it reads like someone who documents their work.</p>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>User story</th><th>How I'll tell it works</th></tr></thead>
+            <tbody>
+              <tr><td>As a hiring manager, I want to know what role Ahmet wants, so I can tell if he fits.</td><td>A reader can name my target role from the first screen.</td></tr>
+              <tr><td>As a hiring manager, I want to find what he built and his part in it, so I can judge his skills.</td><td>A reader finds both case studies and my contribution without help.</td></tr>
+              <tr><td>As a reviewer on a phone, I want to open the code, so I can check the work is real.</td><td>On a 375&nbsp;px screen, each project's Code link opens the right GitHub repository.</td></tr>
+              <tr><td>As a recruiter, I want his résumé, GitHub and LinkedIn in one place, so I can follow up.</td><td>All three open from the homepage.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p><strong>React idea in my own site:</strong> a <em>component</em> is a reusable piece of a page. My project cards use the same structure (Built, My part, Checked) on every project. <em>State</em> is information that can change, like which project is featured or which layout a reader sees.</p>
+        <p><strong>Other checks planned:</strong> use every link with only the keyboard, check a phone screen, and keep private details out of the public site (my career reflection and eligibility stay in Canvas). <strong>Worth measuring:</strong> how many visitors click a Code or Résumé link. A privacy-friendly tool such as GoatCounter could count it.</p>
+
+        <h2 id="build">Two layouts</h2>
         <ul>
           <li><strong>Layout A, one page:</strong> a short headline with the role, then project cards, then profiles. Everything is on one scroll. After the classmate review, its cards also list Built, My part and Checked.</li>
           <li><strong>Layout B, sidebar:</strong> the role, résumé and profiles stay visible in a sidebar while the reader scans the projects. Each card lists Built, My part and Checked.</li>
         </ul>
         <p>Both layouts use the same content and the same case-study pages, so the test compares layout only.</p>
 
-        <h2>How I checked it</h2>
+        <h2 id="checks">How I checked it</h2>
         <ul>
           <li>Every internal link opens a real page (checked Dec 8, 2026).</li>
           <li>Phone width (375 px): no sideways scrolling in either layout.</li>
           <li>Finished and in-progress work is labeled on every project.</li>
         </ul>
 
-        <h2>Classmate test</h2>
+        <h2 id="classmate-test">Classmate test</h2>
         <p>Task, done without coaching: name my target role, then find both case studies, my contribution, my résumé, both profiles and all three repositories.</p>
         <p>A different classmate reviewed both layouts. In Layout A, they said there wasn't enough detail about each project. They preferred Layout B because it gives more detail on each project card. They liked both layouts overall.</p>
 
-        <h2>Which layout I'd use</h2>
+        <h2 id="launch">Which layout I'd use</h2>
         <p><strong>Layout B.</strong> My reviewer preferred it, and it shows what I built, my part and how I checked it for every project without opening a case study. It is now the homepage. Layout A is still available at <a href="../a.html">a.html</a>.</p>
 
-        <h2>Peer feedback and what changed</h2>
+        <h2 id="improve">Peer feedback and what changed</h2>
         <ul>
           <li>Issue: <a href="https://github.com/ahmet360/portfolio/issues/1">#1, Layout A doesn't give enough detail</a></li>
           <li>What I changed: added the same Built, My part and Checked details to every project card in Layout A, and made Layout B the homepage. Old links to <code>b.html</code> still work.</li>
@@ -69,7 +86,7 @@
           <li>What I changed: a charcoal and signal-orange palette, an "AE" monogram, Space Grotesk headings and a dotted texture. The homepage hero now features Common Thread with a screenshot and links to the case study, live store and code. Every other project moved to a "More work" sidebar.</li>
         </ul>
 
-        <h2>How AI helped</h2>
+        <h2 id="ai">How AI helped</h2>
         <p>I used Claude, an AI coding assistant, to draft the page structure, styles and first wording, and to make the change for issue #1. I gave it my résumé and the role I'm aiming for, checked the pages, and chose Layout B based on my classmate's review.</p>
       </article>
     </main>
