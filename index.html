@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Ahmet Elci — Portfolio</title>
     <meta name="description" content="Ahmet Elci, Enterprise AI student at NJIT looking for enterprise AI and automation internships. Projects, résumé and code." />
-    <link rel="icon" href="data:," />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23ff5a1f'/%3E%3Ctext x='16' y='21' font-family='Arial' font-weight='700' font-size='13' text-anchor='middle' fill='%2315171c'%3EAE%3C/text%3E%3C/svg%3E" />
     <link rel="stylesheet" href="css/site.css" />
   </head>
   <body>
@@ -15,66 +15,83 @@
       <nav class="nav" aria-label="Main">
         <a href="./" aria-current="page">Work</a>
         <a href="resume.html">Résumé</a>
+        <a href="https://github.com/ahmet360">GitHub</a>
       </nav>
     </header>
 
-    <main id="main" class="wrap layout-b">
-      <aside class="profile card" aria-labelledby="about">
-        <p class="eyebrow">Layout B · sidebar</p>
-        <h1 id="about" style="font-size: 1.6rem">Ahmet Elci</h1>
-        <p><strong>Looking for:</strong> summer internship in enterprise AI and automation.</p>
-        <p class="muted">B.S. Enterprise AI, NJIT · expected 2028</p>
-        <ul class="plain">
-          <li><a href="resume.html">Résumé</a></li>
-          <li><a href="https://github.com/ahmet360">GitHub: ahmet360</a></li>
-          <li><a href="https://www.linkedin.com/in/ahmet-elci-b29919287">LinkedIn</a></li>
-        </ul>
-      </aside>
+    <main id="main">
+      <section class="hero" aria-labelledby="intro">
+        <div class="wrap">
+          <p class="eyebrow">Enterprise AI · NJIT · open to summer internships</p>
+          <h1 id="intro">I build tools that <span class="hl">real businesses</span> use.</h1>
+          <p class="lead">I run IT and automation for a print shop with 85 machines, and I build Shopify apps and web stores. At NJIT I'm studying Enterprise AI. I'm looking for a summer internship in enterprise AI and automation.</p>
 
-      <div>
-        <h2>Work</h2>
-        <div class="cards" style="grid-template-columns: 1fr">
-          <div class="card">
-            <span class="tag done">Finished · demo</span>
-            <h3 style="margin-top: 10px">Common Thread T-shirt store</h3>
-            <dl class="facts">
-              <dt>Built</dt><dd>Two store versions with checks on size, quantity and total, plus saved fake orders</dd>
-              <dt>My part</dt><dd>Solo: research, plan, build, tests</dd>
-              <dt>Checked</dt><dd>8 unit tests, browser order + reload test, phone layout</dd>
-            </dl>
-            <div class="links">
-              <a href="projects/common-thread.html">Read case study</a>
-              <a href="https://github.com/ahmet360/common-thread-store">Code</a>
-            </div>
-          </div>
-          <div class="card">
-            <span class="tag planned">Planned · looking for a team</span>
-            <h3 style="margin-top: 10px">Group business project</h3>
-            <dl class="facts">
-              <dt>Built</dt><dd>Nothing yet</dd>
-              <dt>My part</dt><dd>To be agreed with the team</dd>
-              <dt>Status</dt><dd>Looking for a team in the IS117 partner discussion</dd>
-            </dl>
-            <div class="links">
-              <a href="projects/group-business.html">Status and plan</a>
-            </div>
-          </div>
-          <div class="card">
-            <span class="tag done">Finished</span>
-            <h3 style="margin-top: 10px">This portfolio</h3>
-            <dl class="facts">
-              <dt>Built</dt><dd>Two layouts, three case studies, résumé page</dd>
-              <dt>My part</dt><dd>Solo</dd>
-              <dt>Checked</dt><dd>Links, phone layout, classmate review (<a href="https://github.com/ahmet360/portfolio/issues/1">issue #1</a>)</dd>
-            </dl>
-            <div class="links">
-              <a href="projects/portfolio.html">Read case study</a>
-              <a href="https://github.com/ahmet360/portfolio">Code</a>
-            </div>
+          <div class="hero-grid">
+            <article class="featured" aria-labelledby="featured-title">
+              <a class="shot" href="projects/common-thread.html" tabindex="-1" aria-hidden="true">
+                <img src="images/common-thread-store.png" alt="" width="1280" height="800" />
+              </a>
+              <div class="body">
+                <span class="tag star">Featured project</span>
+                <span class="tag done">Finished · demo</span>
+                <h2 id="featured-title">Common Thread T-shirt store</h2>
+                <p>A demo store for one everyday white tee, built two ways (shop first vs. community first) to compare which one works better. It checks size, quantity and total, and saves fake orders so you can find them again after a reload.</p>
+                <dl class="facts">
+                  <dt>My part</dt><dd>Solo: research, brand, plan, build, tests</dd>
+                  <dt>Built with</dt><dd>HTML, CSS, JavaScript modules, localStorage</dd>
+                  <dt>Checked</dt><dd>8 unit tests, browser order + reload test, phone layout</dd>
+                </dl>
+                <div class="actions">
+                  <a class="button" href="projects/common-thread.html">Read the case study</a>
+                  <a class="button ghost" href="https://ahmet360.github.io/common-thread-store/a/">Try the live store</a>
+                  <a class="button ghost" href="https://github.com/ahmet360/common-thread-store">Code</a>
+                </div>
+              </div>
+            </article>
+
+            <aside class="sidebar" aria-labelledby="more-work">
+              <h2 id="more-work">More work</h2>
+              <a class="mini" href="projects/group-business.html">
+                <span class="tag planned">Planned · looking for a team</span>
+                <strong>Group business project</strong>
+                <span class="desc">IS117 team project. Status and plan.</span>
+              </a>
+              <a class="mini" href="projects/portfolio.html">
+                <span class="tag done">Finished</span>
+                <strong>This portfolio</strong>
+                <span class="desc">Two layouts, three case studies and a résumé page, revised after classmate reviews.</span>
+              </a>
+              <a class="mini" href="https://github.com/ahmet360/is117-web-server">
+                <span class="tag done">Earlier</span>
+                <strong>Node.js/Express web server</strong>
+                <span class="desc">IS117 server project. Code on GitHub.</span>
+              </a>
+              <a class="mini" href="resume.html">
+                <span class="tag done">At work</span>
+                <strong>InkDrape + shop automations</strong>
+                <span class="desc">A Shopify customization app with 3D previews, and Apps Script/GraphQL order automations. Details on my résumé.</span>
+              </a>
+
+              <div class="contact">
+                <h2>Find me</h2>
+                <ul class="plain" style="margin-top: 10px">
+                  <li><a href="resume.html">Résumé</a></li>
+                  <li><a href="https://github.com/ahmet360">GitHub: ahmet360</a></li>
+                  <li><a href="https://www.linkedin.com/in/ahmet-elci-b29919287">LinkedIn</a></li>
+                </ul>
+              </div>
+            </aside>
           </div>
         </div>
-        <p class="muted" style="margin-top: 16px">Earlier: <a href="https://github.com/ahmet360/is117-web-server">Node.js/Express web server</a>.</p>
-      </div>
+      </section>
+
+      <section class="strip wrap" aria-labelledby="toolbox">
+        <p class="eyebrow">Toolbox</p>
+        <h2 id="toolbox">What I work with</h2>
+        <ul class="skills">
+          <li>Python</li><li>JavaScript / TypeScript</li><li>React</li><li>Flask / FastAPI</li><li>Shopify GraphQL</li><li>Google Apps Script</li><li>Azure OpenAI</li><li>Local models (LM Studio, ComfyUI)</li><li>Cloudflare</li><li>Linux + networking</li>
+        </ul>
+      </section>
     </main>
 
     <footer class="wrap">

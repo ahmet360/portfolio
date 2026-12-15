@@ -2,7 +2,12 @@
 
 Plain HTML and CSS, with no build step. It's meant for GitHub Pages as the `portfolio` repository.
 
-- `index.html`: Layout B (profile sidebar plus project list), the main layout after classmate review ([issue #1](https://github.com/ahmet360/portfolio/issues/1))
+- `index.html`: the homepage. After [issue #1](https://github.com/ahmet360/portfolio/issues/1) it used Layout B (profile sidebar plus project list). After [issue #2](https://github.com/ahmet360/portfolio/issues/2) ("plain white theme") it has:
+  - a charcoal and signal-orange palette with an "AE" monogram
+  - Space Grotesk headings and a dotted blueprint texture
+  - a dark hero that features the main project (Common Thread, with a screenshot)
+  - every other project in a "More work" sidebar
+- `images/common-thread-store.png`: screenshot of the store used in the hero
 - `a.html`: Layout A (one page)
 - `b.html`: redirects to `index.html` so old links still work
 - `resume.html`: résumé draft
